@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPSKiller", "WPSKiller\WPSKiller.csproj", "{78AB5BD8-A8F7-E70C-7C86-7F4BA153AE3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPSKiller.Desktop", "WPSKiller.Desktop\WPSKiller.Desktop.csproj", "{F52E9E14-4C90-33E0-BBA9-A387D52B7FC9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{78AB5BD8-A8F7-E70C-7C86-7F4BA153AE3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78AB5BD8-A8F7-E70C-7C86-7F4BA153AE3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78AB5BD8-A8F7-E70C-7C86-7F4BA153AE3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78AB5BD8-A8F7-E70C-7C86-7F4BA153AE3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F52E9E14-4C90-33E0-BBA9-A387D52B7FC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F52E9E14-4C90-33E0-BBA9-A387D52B7FC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F52E9E14-4C90-33E0-BBA9-A387D52B7FC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F52E9E14-4C90-33E0-BBA9-A387D52B7FC9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {844C84EB-8BA9-4FBB-BEB2-85F1865C2CAB}
+	EndGlobalSection
+EndGlobal
