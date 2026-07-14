@@ -25,6 +25,7 @@ public partial class App : Application
         if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
         {
             // Do not show a main window
+            desktop.ShutdownMode = ShutdownMode.OnExplicitShutdown;
             desktop.MainWindow = null;
 
             // Initialize tray icon
@@ -59,5 +60,6 @@ public partial class App : Application
         };
 
         _trayIcon.Menu = menu;
+        TrayIcon.SetIcons(this, new TrayIcons { _trayIcon });
     }
 }
